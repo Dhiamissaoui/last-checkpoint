@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Store Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-blue-600">MyStore</h1>
+      <nav>
+        <ul class="hidden md:flex space-x-6 font-medium">
+          <li><a href="#home" class="hover:text-blue-600">Home</a></li>
+          <li><a href="#products" class="hover:text-blue-600">Products</a></li>
+          <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="md:hidden text-blue-600" id="menu-btn">☰</button>
+    </div>
+    <div class="md:hidden hidden bg-white px-6 pb-4" id="mobile-menu">
+      <a href="#home" class="block py-2 hover:text-blue-600">Home</a>
+      <a href="#products" class="block py-2 hover:text-blue-600">Products</a>
+      <a href="#contact" class="block py-2 hover:text-blue-600">Contact</a>
+    </div>
+  </header>
+  <section id="home" class="text-center py-16 bg-gradient-to-r from-blue-500 to-blue-700 text-white">
+    <h2 class="text-4xl font-bold mb-4">Welcome to MyStore</h2>
+    <p class="text-lg mb-6">Your one-stop shop for the best products online.</p>
+    <a href="#products" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold shadow hover:bg-gray-100">Shop Now</a>
+  </section>
+  <section id="products" class="container mx-auto py-16 px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">Featured Products</h3>
+    <div class="product-grid">
+      <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-lg transition">
+        <img src="https://via.placeholder.com/300x200" alt="Product 1" class="w-full">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold mb-2">Product One</h4>
+          <p class="text-gray-600 mb-4">A short description of product one.</p>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Shop Now</button>
+        </div>
+      </div>
+      <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-lg transition">
+        <img src="https://via.placeholder.com/300x200" alt="Product 2" class="w-full">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold mb-2">Product Two</h4>
+          <p class="text-gray-600 mb-4">A short description of product two.</p>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Shop Now</button>
+        </div>
+      </div>
+      <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-lg transition">
+        <img src="https://via.placeholder.com/300x200" alt="Product 3" class="w-full">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold mb-2">Product Three</h4>
+          <p class="text-gray-600 mb-4">A short description of product three.</p>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Shop Now</button>
+        </div>
+      </div>
+      <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-lg transition">
+        <img src="https://via.placeholder.com/300x200" alt="Product 4" class="w-full">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold mb-2">Product Four</h4>
+          <p class="text-gray-600 mb-4">A short description of product four.</p>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
